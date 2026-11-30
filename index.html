@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
+
+
+    <link rel="stylesheet" href="./src/output.css">
+
+
+    <style>
+        .mySwiper .swiper-wrapper {
+            display: flex !important;
+            align-items: stretch !important;
+        }
+
+        .mySwiper .swiper-slide {
+            height: auto !important;
+            display: flex !important;
+        }
+    </style>
+
+
+    <title>VoltDrive</title>
+
+
+</head>
+
+<body>
+
+
+    <header class="w-full bg-white border-b border-slate-200">
+        <nav class="max-w-[1500px] mx-auto px-6 lg:px-10 py-4">
+            <div class="flex items-center justify-between">
+                <a href="#" class="flex items-center gap-2">
+                    <img src="images/car-logo.png" alt="" class="w-24 h-auto">
+                </a>
+
+                <div class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600 uppercase">
+                    <a href="#" class="hover:text-sky-400 transition">
+                        Models
+                    </a>
+
+                    <a href="#" class="hover:text-sky-400 transition">
+                        Charging
+                    </a>
+
+                    <a href="#" class="hover:text-sky-400 transition">
+                        Technology
+                    </a>
+
+                    <a href="#" class="hover:text-sky-400 transition">
+                        Sustainability
+                    </a>
+
+                    <a href="#" class="hover:text-sky-400 transition">
+                        About Us
+                    </a>
+                    <a href="#" class="hover:text-sky-400 transition">
+                        Support
+                    </a>
+                </div>
+
+                <div class="hidden md:flex items-center gap-6  ">
+                    <a href="#" class="text-sm font-medium text-slate-700 hover:text-slate-900 transition flex gap-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6 hover:text-sky-400">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0 1 21 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0 1 12 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 0 1 3 12c0-1.605.42-3.113 1.157-4.418" />
+                        </svg>
+                        <span class="hover:text-sky-400"> EN</span>
+
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6 hover:text-sky-400">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                        </svg>
+
+                    </a>
+
+                    <a href="#"
+                        class="rounded-xl bg-sky-400 px-4 py-3 text-sm   font-semibold text-black uppercase shadow-lg shadow-blue-200 hover:bg-sky-300 transition">
+                        Book a Test Drive
+                    </a>
+                </div>
+
+                <button
+                    class="lg:hidden flex items-center justify-center w-11 h-11 rounded-xl border border-slate-200 text-slate-700">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
+                        strokeWidth="1.5" class="size-6 ">
+                        <path strokeLinecap="round" strokeLinejoin="round"
+                            d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="w-full md:min-h-[80vh] min-h-[70vh] bg-cover  bg-no-repeat"
+        style="background-image: url('./images/bg.webp');">
+        <div class="max-w-[1500px] mx-auto md:min-h-[76vh] min-h-[60vh] flex items-center px-12  ">
+
+            <div class="flex flex-col gap-6 ">
+                <h1 class="text-black text-5xl md:text-6xl lg:text-7xl font-bold font-sans leading-tight md:leading-20">
+                    Drive the Future.
+                    <br> <span class="text-sky-400">Today.</span>
+                </h1>
+                <p class="font-slogan text-md md:text-xl leading-8  md:max-w-lg max-w-md">Automotive delivers
+                    intelligent
+                    performance,
+                    zero
+                    emissions, and
+                    a
+                    smarter way to go.</p>
+                <div class="flex gap-4">
+                    <button
+                        class="rounded-xl duration-300 uppercase bg-sky-400  md:px-7 md:py-3 px-4 py-2 text-sm md:text-md font-semibold text-black shadow-lg shadow-blue-200 hover:bg-sky-300 transition">Explore
+                        Models &rarr;</button>
+                    <button
+                        class="rounded-xl border-2 border-gray-500 uppercase md:px-7 md:py-3 px-4 py-2 text-sm md:text-md font-semibold text-black shadow-lg shadow-blue-200 hover:bg-gray-300 transition">Book
+                        a Test Drive &rarr;</button>
+                </div>
+
+                <div class="flex gap-4  md:mt-5 items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor"
+                        viewBox="2 2 20 20" class="hover:text-gray-500">
+
+                        <path
+                            d="M12 2C6.49 2 2 6.49 2 12s4.49 10 10 10 10-4.49 10-10S17.51 2 12 2m0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8">
+                        </path>
+                        <path d="m9 17 8-5-8-5z"></path>
+                    </svg>
+                    <p class=" text-md md:text-lg hover:text-gray-500 cursor-pointer">Watch full Video</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+
+        <div class="max-w-[1500px] mx-auto px-8 py-8 bg-white rounded-xl -mt-3 md:-mt-10 shadow-xl shadow-blue-200">
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 justify-evenly gap-2 items-center ">
+
+
+                <div class="flex gap-4 items-center justify-center transition duration-300 hover:scale-105">
+
+                    <img src="/images/icons/batterie-pleine.png" alt="" class="w-12">
+                    <div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="font-bold text-lg md:text-xl text-black">Up to 620 km <br>Range</h3>
+                            <p class="lg:text-md text-sm text-gray-700">WLTP Certified</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="flex gap-4 items-center justify-center transition duration-300 hover:scale-105">
+
+                    <img src="/images/icons/boulon.png" alt="" class="w-12">
+                    <div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="font-bold text-lg md:text-xl text-black">4.2s <br>
+
+                                0-100 km/h </h3>
+                            <p class="lg:text-md text-sm text-gray-700">Dual Motor AWD</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="flex gap-4 items-center justify-center transition duration-300 hover:scale-105">
+
+                    <img src="/images/icons/energique.png" alt="" class="w-12">
+                    <div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="font-bold text-lg md:text-xl text-black">800V <br>
+
+                                Ultra-Fast Charging</h3>
+                            <p class="lg:text-md text-sm text-gray-700">10–80% in 18 Min</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="flex gap-4 items-center justify-center transition duration-300 hover:scale-105">
+
+                    <img src="/images/icons/bouclier.png" alt="" class="w-12">
+                    <div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="font-bold text-lg md:text-xl text-black">SmartDrive OS <br>AI-Powered</h3>
+                            <p class="lg:text-md text-sm text-gray-700">Always Evolving</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="flex gap-4 items-center justify-center transition duration-300 hover:scale-105">
+
+
+                    <img src="/images/icons/voiture-propre.png" alt="" class="w-12">
+
+
+
+                    <div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="font-bold text-lg md:text-xl text-black">5-Star <br>
+
+                                Safety Rating</h3>
+                            <p class="lg:text-md text-sm text-gray-700">Euro NCAP</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="py-20">
+        <div class="max-w-[1500px] mx-auto px-12">
+
+            <div class="lg:grid lg:grid-cols-[40%_60%] lg:items-center flex flex-col lg:gap-4 gap-8">
+
+                <div class=" flex flex-col gap-4 mb-4">
+
+                    <span class="text-sky-400 font-semibold text-md ">CHARGE ANYWHERE</span>
+                    <h2 class="font-bold text-3xl md:text-4xl lg:leading-14 font-sans">A Smarter Charging <br>
+                        Ecosystem
+                    </h2>
+                    <p class="text-sm md:text-lg leading-8 md:max-w-sm text-gray-700">VoltDrive gives you complete
+                        freedom
+                        with access to the largest and fastest-growing charging
+                        network.</p>
+                    <button
+                        class="w-fit rounded-xl duration-300 uppercase bg-sky-400  md:px-7 md:py-3 px-4 py-2 text-sm md:text-md font-semibold text-black shadow-lg shadow-blue-200 hover:bg-sky-300 transition">Explore
+                        Charging &rarr;</button>
+                </div>
+
+                <div class="grid md:grid-cols-3 grid-cols-1 gap-8 w-full">
+                    <article
+                        class="overflow-hidden rounded-xl border border-sky-200 bg-white shadow-xs transition duration-300 hover:scale-105">
+                        <img alt="" src="/images/charging.png" class="h-auto w-full object-cover" />
+
+                        <div class="p-4 sm:p-6">
+                            <a href="#">
+                                <h3 class="text-lg md:text-xl font-semibold text-black">
+                                    Home Charging
+                                </h3>
+                            </a>
+
+                            <p class="mt-2 line-clamp-3 text-lg  text-gray-700">
+                                Convenient. Fast. Reliable.
+                            </p>
+
+
+                        </div>
+                    </article>
+
+
+                    <article
+                        class="overflow-hidden rounded-xl border border-sky-200 bg-white shadow-xs transition duration-300 hover:scale-105">
+                        <img alt="" src="/images/fast.png" class="h-auto w-full object-cover" />
+
+                        <div class="p-4 sm:p-6">
+                            <a href="#">
+                                <h3 class="text-lg md:text-xl font-semibold text-black ">
+                                    Public Network
+                                </h3>
+                            </a>
+
+                            <p class="mt-2 line-clamp-3 text-lg  text-gray-700">
+                                500,000+ Stations Worldwide
+                            </p>
+
+
+                        </div>
+                    </article>
+
+
+                    <article
+                        class="overflow-hidden rounded-xl border border-sky-200 bg-white shadow-xs transition duration-300 hover:scale-105">
+                        <img alt="" src="/images/home.png" class="h-auto w-full object-cover" />
+
+                        <div class="p-4 sm:p-6">
+                            <a href="#">
+                                <h3 class="text-lg md:text-xl font-semibold text-black">
+                                    Ultra-Fast Charging
+                                </h3>
+                            </a>
+
+                            <p class="mt-2 line-clamp-3 text-sm md:text-lg text-gray-700">
+                                Ready in Minutes.
+                            </p>
+
+
+                        </div>
+                    </article>
+
+
+                </div>
+
+
+
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <div class="max-w-[1500px] mx-auto lg:px-6 px-12 py-12">
+
+            <div class="flex flex-col gap-2 justify-center items-center ">
+
+                <span class="text-sm font-bold tracking-widest text-sky-400 uppercase text-center">OUR LINEUP</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 text-center mt-2">Built for Every Journey</h2>
+
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-12 mt-12">
+
+
+
+
+                    <div
+                        class="flex flex-col gap-4 bg-gray-100 p-8 rounded-xl hover:bg-white border border-gray-100 hover:border-sky-400 transition duration-300 hover:scale-105">
+
+
+
+                        <div class="flex justify-between">
+
+                            <div class="flex flex-col gap-2">
+                                <h3 class="text-lg md:text-xl font-bold text-gray-900">VoltDrive S</h3>
+                                <p class="text-sm text-gray-700 mt-1">Compact, Agile, Efficient.</p>
+                            </div>
+
+                            <button
+                                class=" hidden bg-sky-400 text-xs font-semibold px-4 py-2 rounded-full text-black hover:bg-sky-300">Popular</button>
+
+                        </div>
+
+
+                        <img src="/images/car_1.png" alt="" class="w-full h-auto">
+
+                        <div class="flex justify-between">
+                            <p text-sm text-gray-500 mt-1><span class="font-bold">420 km</span> <br> Range (WLTP)</p>
+                            <p text-sm text-gray-500 mt-1><span class="font-bold">6.1s</span> <br> 0–100 km/h</p>
+                            <p text-sm text-gray-500 mt-1><span class="font-bold">RWD</span> <br> Drive Type</p>
+
+
+                        </div>
+                        <a href=""
+                            class="inline-flex items-center text-sm font-semibold text-sky-400 hover:text-sky-600 mt-6">Learn
+                            More &rarr;</a>
+                    </div>
+
+
+
+                    <div
+                        class="flex flex-col gap-4 bg-gray-100 p-8 rounded-xl hover:bg-white border border-gray-100 hover:border-sky-400 transition duration-300 hover:scale-105">
+
+
+
+                        <div class="flex justify-between">
+
+                            <div class="flex flex-col gap-2">
+                                <h3 class="text-lg md:text-xl font-bold text-gray-900">VoltDrive X</h3>
+                                <p class="text-sm text-gray-700 mt-1">Versatile, Powerful, Smart.</p>
+                            </div>
+
+                            <button
+                                class="h-fit bg-sky-400 text-xs font-semibold px-4 py-2 rounded-full text-black hover:bg-sky-300">Popular</button>
+
+                        </div>
+
+
+                        <img src="/images/car_2.png" alt="" class="w-full h-auto">
+
+                        <div class="flex justify-between">
+                            <p text-sm text-gray-500 mt-1><span class="font-bold">620 km</span> <br> Range (WLTP)
+                            </p>
+                            <p text-sm text-gray-500 mt-1><span class="font-bold">4.2s</span> <br> 0–100 km/h</p>
+                            <p text-sm text-gray-500 mt-1><span class="font-bold">RWD</span> <br>Drive Type</p>
+
+
+                        </div>
+                        <a href=""
+                            class="inline-flex items-center text-sm font-semibold text-sky-400 hover:text-sky-600 mt-6">Learn
+                            More &rarr; </a>
+                    </div>
+
+
+
+
+                    <div
+                        class="flex flex-col gap-4 bg-gray-100 p-8 rounded-xl hover:bg-white border border-gray-100 hover:border-sky-400 transition duration-300 hover:scale-105">
+
+
+
+                        <div class="flex justify-between">
+
+                            <div class="flex flex-col gap-2">
+                                <h3 class="text-lg md:text-xl font-bold text-gray-900">VoltDrive GT</h3>
+                                <p class="text-sm text-gray-700 mt-1">Performance, Redefined.</p>
+                            </div>
+
+                            <button
+                                class="hidden h-fit bg-sky-400 text-xs font-semibold px-4 py-2 rounded-full text-black hover:bg-sky-300">Popular</button>
+
+                        </div>
+
+
+                        <img src="/images/car_3.png" alt="" class="w-full h-auto">
+
+                        <div class="flex justify-between">
+                            <p text-sm text-gray-500 mt-1><span class="font-bold">560 km</span> <br> Range (WLTP)</p>
+                            <p text-sm text-gray-500 mt-1><span class="font-bold"> 3.4s</span> <br>0–100 km/h</p>
+                            <p text-sm text-gray-500 mt-1><span class="font-bold">RWD</span> <br> Drive Type</p>
+
+
+                        </div>
+                        <a href=""
+                            class="inline-flex items-center text-sm font-semibold text-sky-400 hover:text-sky-600 mt-6">Learn
+                            More &rarr;</a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+    <section class="py-16 lg:py-20">
+
+        <div class="w-full grid grid-cols-1 lg:grid-cols-[45%_55%] min-h-[40vh] gap-6 border-t-1 border-gray-200">
+
+            <div class="flex flex-col gap-4  justify-center px-6 md:px-12 py-6 md:py-8 ">
+                <span class="text-md font-bold tracking-widest text-sky-500 uppercase">ENGINEERED FOR THE
+                    FUTURE</span>
+                <h2 class="font-bold text-3xl md:text-4xl lg:leading-12 font-sans">
+                    Sustainable Luxury <br>in
+                    Every Detail.</h2>
+
+                <p class="max-w-sm md:max-w-lg text-sm md:text-lg leading-8  text-gray-700">Designed with
+                    purpose and
+                    built for
+                    tomorrow. Every curve and finish is crafted
+                    using eco-friendly
+                    materials and advanced precision technology. Exceptional quality that respects the planet while
+                    defining modern elegance.</p>
+                <a href="" class="font-semibold text-sm text-sky-400 hover:text-sky-600 ">EXPLORE INNOVATION
+                    &rarr;</a>
+            </div>
+            <div class="w-full px-6 md:px-12 lg:px-0">
+                <img src="images/production-car.webp" alt="" class="h-full w-full object-cover ">
+            </div>
+
+
+        </div>
+
+        <div class="w-full grid grid-cols-1 lg:grid-cols-[55%_45%] min-h-[40vh] gap-6 lg:bg-sky-50 mt-8 lg:mt-0">
+
+
+
+            <div class="w-full px-6 md:px-12 lg:px-0 order-2 lg:order-1">
+                <img src="images/car-automotive.webp" alt="" class="h-full w-full object-cover ">
+            </div>
+
+            <div class="flex flex-col gap-4  justify-center px-6 md:px-12 py-6 md:py-8 order-1 lg:order-2">
+                <span class="text-md font-bold tracking-widest text-sky-500 uppercase">DESIGNED FOR INTELLIGENT
+                    DRIVING</span>
+                <h2 class="font-bold text-3xl md:text-4xl lg:leading-12 font-sans">
+                    An Interior Built Around <br>
+                    Next-Gen Tech.</h2>
+
+                <p class="max-w-sm md:max-w-lg text-sm md:text-lg leading-8  text-gray-700">Zero emissions,
+                    maximum
+                    connectivity. Step into a quiet, intuitive cockpit equipped with smart performance features that
+                    seamlessly connect you to the road while elevating every journey.</p>
+                <a href="" class="font-semibold text-sm text-sky-400 hover:text-sky-600 ">DISCOVER THE COCKPIT
+                    &rarr;</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+
+            <div class="flex flex-col gap-8">
+
+
+                <div class="text-center md:mb-16 ">
+                    <span class="text-md font-bold tracking-widest text-sky-500 uppercase">
+                        WHAT DRIVERS SAY
+                    </span>
+                    <h2 class="font-bold text-3xl md:text-4xl lg:leading-12 font-sans">
+                        Real Stories. Real Drivers.
+                    </h2>
+                </div>
+
+
+                <div class="swiper mySwiper w-full overflow-visible py-6">
+                    <div class="swiper-wrapper pb-12">
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-gray-50/60 rounded-3xl p-8 border border-gray-100 flex flex-col justify-between shadow-xs gap-4 transition duration-300 hover:border-sky-400">
+                                <div class="flex items-start gap-4">
+
+                                    <span class="text-sky-500 text-4xl font-serif leading-none select-none">“</span>
+
+                                    <p class="text-sm md:text-lg text-gray-600 leading-relaxed font-normal">
+                                        The VoltDrive X changed the way I think about electric cars. Incredible range,
+                                        super
+                                        fast
+                                        charging, and a joy to drive.
+                                    </p>
+                                </div>
+
+                                <div class="mt-8 flex items-end justify-between">
+                                    <div>
+                                        <p class="text-sm font-semibold text-gray-800">— Alex P.</p>
+
+                                        <div class="flex gap-1 text-sky-500 text-sm mt-2">
+                                            ★ ★ ★ ★ ★
+                                        </div>
+                                    </div>
+
+                                    <img src="https://i.pravatar.cc/100?img=12" alt="Alex P."
+                                        class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-xs" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-gray-50/60 rounded-3xl p-8 border border-gray-100 flex flex-col justify-between shadow-xs gap-4 transition duration-300  hover:border-sky-400">
+                                <div class="flex items-start gap-4">
+
+                                    <span class="text-sky-500 text-4xl font-serif leading-none select-none">“</span>
+
+                                    <p class="text-sm md:text-lg text-gray-600 leading-relaxed font-normal">
+                                        Sleek design, cutting-edge tech, and sustainability that actually makes a
+                                        difference.
+                                        I'm
+                                        proud to drive VoltDrive.
+                                    </p>
+                                </div>
+
+                                <div class="mt-8 flex items-end justify-between">
+                                    <div>
+                                        <p class="text-sm font-semibold text-gray-800">— Sofia L.</p>
+
+                                        <div class="flex gap-1 text-sky-500 text-sm mt-2">
+                                            ★ ★ ★ ★ ★
+                                        </div>
+                                    </div>
+
+                                    <img src="https://i.pravatar.cc/100?img=5" alt="Sofia L."
+                                        class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-xs" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-gray-50/60 rounded-3xl p-8 border border-gray-100 flex flex-col justify-between shadow-xs gap-4 transition duration-300  hover:border-sky-400">
+                                <div class="flex items-start gap-4">
+
+                                    <span class="text-sky-500 text-4xl font-serif leading-none select-none">“</span>
+
+                                    <p class="text-sm md:text-lg text-gray-600 leading-relaxed font-normal">
+                                        Charging is effortless and the performance is next level. VoltDrive GT is simply
+                                        in a
+                                        class
+                                        of its own.
+                                    </p>
+                                </div>
+
+                                <div class="mt-8 flex items-end justify-between">
+                                    <div>
+                                        <p class="text-sm font-semibold text-gray-800">— Daniel K.</p>
+
+                                        <div class="flex gap-1 text-sky-500 text-sm mt-2">
+                                            ★ ★ ★ ★ ★
+                                        </div>
+                                    </div>
+
+                                    <img src="https://i.pravatar.cc/100?img=11" alt="Daniel K."
+                                        class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-xs" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-gray-50/60 rounded-3xl p-8 border border-gray-100 flex flex-col justify-between shadow-xs gap-4 transition duration-300 hover:border-sky-400">
+                                <div class="flex items-start gap-4">
+
+                                    <span class="text-sky-500 text-4xl font-serif leading-none select-none">“</span>
+
+                                    <p class="text-sm md:text-lg text-gray-600 leading-relaxed font-normal">
+                                        The intelligent cockpit makes driving so smooth and effortless. The smart
+                                        features paired with zero emissions .
+                                    </p>
+                                </div>
+
+                                <div class="mt-8 flex items-end justify-between">
+                                    <div>
+                                        <p class="text-sm font-semibold text-gray-800">— Marcus T.</p>
+
+                                        <div class="flex gap-1 text-sky-500 text-sm mt-2">
+                                            ★ ★ ★ ★ ★
+                                        </div>
+                                    </div>
+
+                                    <img src="https://i.pravatar.cc/100?img=3" alt="Daniel K."
+                                        class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-xs" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-slide h-auto flex">
+
+                            <div
+                                class="bg-gray-50/60 rounded-3xl p-8 border border-gray-100 flex flex-col justify-between shadow-xs gap-4 transition duration-300 hover:border-sky-400">
+                                <div class="flex items-start gap-4">
+
+                                    <span class="text-sky-500 text-4xl font-serif leading-none select-none">“</span>
+
+                                    <p class="text-sm md:text-lg text-gray-600 leading-relaxed font-normal">
+                                        Instant responsiveness, quiet power, and unmatched comfort. Driving the
+                                        future isn't just a promise here.
+                                    </p>
+                                </div>
+
+                                <div class="mt-8 flex items-end justify-between">
+                                    <div>
+                                        <p class="text-sm font-semibold text-gray-800">— Elena R.</p>
+
+                                        <div class="flex gap-1 text-sky-500 text-sm mt-2">
+                                            ★ ★ ★ ★ ★
+                                        </div>
+                                    </div>
+
+                                    <img src="https://i.pravatar.cc/100?img=50" alt="Daniel K."
+                                        class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-xs" />
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="swiper-slide h-auto flex">
+                            <div
+                                class="bg-gray-50/60 rounded-3xl p-8 border border-gray-100 flex flex-col justify-between shadow-xs gap-4 transition duration-300 hover:border-sky-400">
+                                <div class="flex items-start gap-4">
+
+                                    <span class="text-sky-500 text-4xl font-serif leading-none select-none">“</span>
+
+                                    <p class="text-sm md:text-lg text-gray-600 leading-relaxed font-normal">
+                                        The craftsmanship of the interior is stunning, and knowing it's built with
+                                        sustainable materials.
+                                    </p>
+                                </div>
+
+                                <div class="mt-8 flex items-end justify-between">
+                                    <div>
+                                        <p class="text-sm font-semibold text-gray-800">— David K.</p>
+
+                                        <div class="flex gap-1 text-sky-500 text-sm mt-2">
+                                            ★ ★ ★ ★ ★
+                                        </div>
+                                    </div>
+
+                                    <img src="https://i.pravatar.cc/100?img=51" alt="Daniel K."
+                                        class="w-12 h-12 rounded-full object-cover border-2 border-white shadow-xs" />
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="swiper-pagination "></div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="bg-gray-200 relative overflow-hidden py-12 px-6  ">
+        <div class="max-w-7xl mx-auto  flex flex-col gap-8 md:flex-row justify-center items-center z-10 ">
+
+
+            <div class=" flex flex-col text-center md:text-left gap-4 md:max-w-sm">
+                <h2 class="text-3xl lg:text-4xl font-bold text-black leading-tight">Stay charged.<br />Stay ahead.</h2>
+                <p class="text-sm text-gray-600 text-sm md:text-lg leading-8">Subscribe to our newsletter for the latest
+                    updates, innovations, and
+                    offers.</p>
+            </div>
+
+            <div class="flex flex-col gap-4  max-w-lg">
+
+                <form action="" class="flex items-center bg-white rounded-full p-1.5 shadow-sm w-full">
+
+                    <input type="email" placeholder="Enter your email"
+                        class="flex-1 px-4 py-2 text-sm text-gray-800 outline-none rounded-l-full bg-transparent">
+                    <button
+                        class="bg-sky-400 text-black font-semibold text-sm px-6 py-2.5 rounded-full flex items-center gap-2 hover:bg-sky-600 transition cursor-pointer shrink-0">Subscribe
+                        &rarr;</button>
+
+
+                </form>
+                <label for="" class="flex items-center gap-2 text-xs text-gray-600 mt-1 cursor-pointer">
+                    <input type="checkbox" name="" id="" class="rounded border-gray-400 accent-black">
+                    <span class="text-sm  ">I agree to receive updates from NeonVolt Mobility.</span>
+                </label>
+
+            </div>
+        </div>
+
+        <div class="hidden lg:block absolute right-0 inset-y-0 pointer-events-none h-full w-[20%] z-0">
+            <img src="images/cr.webp" alt="" class="h-full w-full object-cover object-left ">
+        </div>
+
+
+    </section>
+
+
+
+    <footer class=" w-full  mx-auto text-black pt-8 lg:pt-20 px-4 sm:px-8 md:px-16 lg:px-28  overflow-hidden">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-6 gap-8 md:gap-12">
+
+            <div class="lg:col-span-3 space-y-6">
+                <a href="https://prebuiltui.com" class="block">
+                    <img src="images/car-logo.png" alt="" class="w-32 h-auto">
+                </a>
+                <p class=" text-gray-700 max-w-96 text-sm md:text-lg leading-8">AUTOMOTIVE is committed to accelerating
+                    the world's transition
+                    to sustainable mobility with innovation, integrity, and purpose</p>
+                <div class="flex gap-5 md:gap-6 order-1 md:order-2">
+
+                    <a href="#" class="text-black hover:text-sky-600">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" />
+                        </svg>
+                    </a>
+
+                    <a href="#" class="text-black hover:text-sky-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" />
+                            <path d="M9 18c-4.51 2-5-2-7-2" />
+                        </svg>
+                    </a>
+
+                    <a href="#" class="text-black hover:text-sky-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                            <rect width="4" height="12" x="2" y="9" />
+                            <circle cx="4" cy="4" r="2" />
+                        </svg>
+                    </a>
+
+                    <a href="#" class="text-black hover:text-sky-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17" />
+                            <path d="m10 15 5-3-5-3z" />
+                        </svg>
+                    </a>
+
+                    <a href="#" class="text-black hover:text-sky-600">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-8 md:gap-12 lg:gap-28 items-start">
+
+                <div>
+                    <h3 class="font-semibold text-sm md:text-lg mb-4">Models</h3>
+                    <ul class="space-y-3 text-sm text-black">
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">VoltDrive S</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">VoltDrive X</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">VoltDrive GT</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">Compare Models</a></li>
+
+                    </ul>
+                </div>
+
+
+                <div>
+                    <h3 class="font-semibold text-sm md:text-lg mb-4">Charging</h3>
+                    <ul class="space-y-3 text-sm text-black">
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">Home Charging</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">Public Network</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">Charging App</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">Charging Map</a></li>
+
+                    </ul>
+                </div>
+
+
+                <div>
+                    <h3 class="font-semibold text-sm md:text-lg mb-4">Company</h3>
+                    <ul class="space-y-3 text-sm text-black">
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">About Us</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">Sustainability</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">Careers</a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-sky-600">Newsroom</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto mt-12 pt-4 border-t border-gray-600 flex justify-between items-center">
+            <p class="text-gray-600 text-sm">© 2025 PrebuiltUI Design</p>
+            <p class='text-sm text-gray-600'>All right reserved.</p>
+        </div>
+
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js" defer></script>
+    <script src="file.js" defer></script>
+</body>
+
+</html>
